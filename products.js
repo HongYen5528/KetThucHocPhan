@@ -14,7 +14,7 @@ const products = [
         name: "THỨC ĂN HẠT CLASSIC PETS CHO CHÓ CON - VỊ SỮA",
         category: "Thức ăn",
         price: 28000,
-        image: "https://marupetshop.com/images/stories/virtuemart/product/resized/z3906935299305_dab0e158896413569596fc52e37e5308-(1)_400x400.jpg",
+        image: "https://fagopet.vn/storage/xt/wx/xtwxmnyniktp29skmrm9ynlej40e_classic-pets-400g_(3).webp",
         description: "(Bịch 400g)<br>Đặc điểm nổi bật :<br>- Hệ thống tiêu hóa khỏe mạnh và khả năng tiêu hóa tốt.<br>- Protein , Canxi , Photpho : giúp phát triển cơ bắp , xương và răng trong giai đoạn tăng trưởng. <br>- Vitamin E và Selen : giúp tăng cường hệ miễn dịch. <br>-Omega 3&6 : giúp cho da và lông phát triển tốt.",
         emoji: "🐶"
     },
